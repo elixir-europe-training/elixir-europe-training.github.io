@@ -42,6 +42,12 @@
         "image": "assets/images/white-orange-logo.png"
     },
     {
+        "title": "ELIXIR-trainer",
+        "url": null,
+        "content": " v0.0.4-beta  :star: 2",
+        "image": "assets/images/white-orange-logo.png"
+    },
+    {
         "title": "ELIXIR-TrP-LiterateProgrammingR-CodeRep",
         "url": "https://elixir-europe-training.github.io/ELIXIR-TrP-LiterateProgrammingR-CodeRep/",
         "content": " v1.0  :star: 0",
@@ -63,12 +69,6 @@
         "title": "ELIXIR-TrP-Foundations-LessonTemplate",
         "url": "https://elixir-europe-training.github.io/ELIXIR-TrP-Foundations-LessonTemplate",
         "content": " pre-v1.0.0  :star: 0",
-        "image": "assets/images/white-orange-logo.png"
-    },
-    {
-        "title": "ELIXIR-trainer",
-        "url": null,
-        "content": " v0.0.4-beta  :star: 0",
         "image": "assets/images/white-orange-logo.png"
     },
     {
